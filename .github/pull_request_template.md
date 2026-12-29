@@ -1,19 +1,15 @@
-## Goal and ownership
+## Aufgabe und zuständiges Projekt
 
-## Changes and compatibility
+## Änderung, Komponenten und Schnittstellen
 
-## Documentation and links checked
+## Dokumentation und geprüfte Links
 
-## Tests, results and remaining checks
+## Tests und ausstehende Prüfungen
 
-## Version, rollout order and rollback
+## Version, Reihenfolge und Rückfall
 
-## Decisions and next step
+## Offene Entscheidungen und nächster Schritt
 
 Betriebsübergabe: nein
 
-<!-- For an operator check, replace nein with ja on the line above. Keep operational details and private references out of this PR. -->
-
-<!-- Identify the applicable rule version and affected responsibilities. -->
-
-<!-- Propose permanent rule changes privately with authorization. Verify automated documentation updates against the reviewed pull request. -->
+<!-- Eigene Texte auf Deutsch verfassen. Regelversion und Zuständigkeit nennen. Nur öffentliche Angaben und synthetische Beispiele verwenden. Originale erhalten. Betriebsdetails und Regelvorschläge privat behandeln. -->

@@ -1,3 +1,3 @@
-# Project overview
+# Projektübersicht
 
-Describe purpose, scope, owners and entry points. Link current status, version, supported features, known issues, next steps, documentation, interfaces, checks, change history, contributor rules and pull requests. Preserve upstream guidance. Use only public references.
+Zweck, Umfang, Zuständigkeit und Einstieg auf Deutsch beschreiben. Stand, Version, Funktionen, bekannte Probleme, nächste Schritte, Dokumentation, Schnittstellen, Prüfungen, Änderungen, Regeln und Pull Requests verlinken. Originaltexte erhalten. Nur öffentliche Verweise verwenden.

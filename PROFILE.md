@@ -1,5 +1,6 @@
-# Scope · Paperless MCP
+# Paperless MCP · Zuständigkeiten
 
-Maintain MCP server, tools and tests. Excluded scope — Deployment, private data and service administration.
-Use Synthetic fixtures for tests. Provide MCP tools and check compatibility with Document API.
-Coordinate interface changes with the affected maintainers. Refer installation, operation and acceptance to the operator privately. No public incident reports or internal references.
+Entwicklung und Pflege — MCP-Server, Werkzeuge und Tests.
+Ausgeschlossen — Bereitstellung, private Daten und Dienstverwaltung.
+Testgrundlage — Synthetische Testdaten. Bereitgestellt — MCP-Werkzeuge. Schnittstelle — Dokumenten-API.
+Schnittstellenänderungen mit den betroffenen Projekten abstimmen. Betrieb, Installation und Abnahme privat mit dem Betreiber klären. Keine privaten Vorfälle oder internen Verweise veröffentlichen.
