@@ -13,3 +13,5 @@
 Betriebsübergabe: nein
 
 <!-- For an operator check, replace nein with ja on the line above. Keep operational details and private references out of this PR. -->
+
+<!-- Identify the applicable rule version and affected responsibilities. -->

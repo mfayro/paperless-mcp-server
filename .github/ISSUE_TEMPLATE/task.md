@@ -15,3 +15,5 @@ title: ""
 ## Decisions and next step
 
 <!-- Use synthetic examples. Do not include private data, logs or internal links. -->
+
+<!-- Identify the applicable rule version and affected responsibilities. -->
