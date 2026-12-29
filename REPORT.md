@@ -1,3 +1,3 @@
-# Work report
+# Arbeitsbericht
 
-Give the date, goal and owner. Summarize changes, interfaces, verified results and open tests. Document approval, rollback, decisions and the next step. Omit empty sections. Keep deployment evidence private.
+Datum, Ziel und Zuständigkeit, Änderungen und Schnittstellen, bestandene und offene Prüfungen, Freigabe und Rückweg, offene Entscheidungen und nächsten Schritt auf Deutsch dokumentieren. Leere Abschnitte weglassen. Betriebsnachweise bleiben privat.

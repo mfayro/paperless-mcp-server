@@ -1,21 +1,19 @@
 ---
-name: Task
-about: Describe a proposed change using public information only
+name: Aufgabe
+about: Arbeit im zuständigen Projekt planen und prüfen
 title: ""
 ---
 
-## Goal and ownership
+## Ziel und Zuständigkeit
 
-## Scope and compatibility
+## Umfang und betroffene Schnittstellen
 
-## Acceptance criteria
+## Abnahmekriterien
 
-## Tests and rollback
+- [ ] Erwartetes Ergebnis nachvollziehbar beschrieben
 
-## Decisions and next step
+## Test und Rückweg
 
-<!-- Use synthetic examples. Do not include private data, logs or internal links. -->
+## Offene Entscheidungen und nächster Schritt
 
-<!-- Identify the applicable rule version and affected responsibilities. -->
-
-<!-- Propose permanent rule changes privately with authorization. Verify automated documentation updates against the reviewed pull request. -->
+<!-- Eigene Texte auf Deutsch verfassen. Regelversion und Zuständigkeit nennen. Nur öffentliche Angaben und synthetische Beispiele verwenden. Originale erhalten. Betriebsdetails und Regelvorschläge privat behandeln. -->
