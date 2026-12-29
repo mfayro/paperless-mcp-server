@@ -1,5 +1,9 @@
 # Paperless MCP Server
 
+<!-- public-navigation:start -->
+[Pull requests](https://github.com/mfayro/paperless-mcp-server/pulls) · [Checks](https://github.com/mfayro/paperless-mcp-server/actions) · [Contributor rules](AGENTS.md) · [Task template](.github/ISSUE_TEMPLATE/task.md)
+<!-- public-navigation:end -->
+
 [![CI](https://github.com/mKenfenheuer/paperless-mcp-server/actions/workflows/ci.yml/badge.svg)](https://github.com/mKenfenheuer/paperless-mcp-server/actions/workflows/ci.yml)
 [![Docker image](https://github.com/mKenfenheuer/paperless-mcp-server/actions/workflows/docker.yml/badge.svg)](https://github.com/mKenfenheuer/paperless-mcp-server/actions/workflows/docker.yml)
 
