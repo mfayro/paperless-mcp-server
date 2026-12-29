@@ -17,3 +17,5 @@ title: ""
 <!-- Use synthetic examples. Do not include private data, logs or internal links. -->
 
 <!-- Identify the applicable rule version and affected responsibilities. -->
+
+<!-- Propose permanent rule changes privately with authorization. Verify automated documentation updates against the reviewed pull request. -->
