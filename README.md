@@ -179,7 +179,7 @@ docker build -t paperless-mcp-server .
 
 ### Releases
 
-Every push to `main` publishes `ghcr.io/mkenfenheuer/paperless-mcp-server:latest`. Tags like `v1.2.3` publish `1.2.3`, `1.2` and `1`. Images are built for `linux/amd64` and `linux/arm64`.
+Only approved version tags such as `v1.2.3` publish images to `ghcr.io/mfayro/paperless-mcp-server` for `linux/amd64` and `linux/arm64`. Merges to `main` and manual builds do not publish images.
 
 ## License
 
